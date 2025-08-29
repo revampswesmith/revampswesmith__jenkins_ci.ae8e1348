@@ -1,0 +1,15 @@
+{
+    "benchmark": "jenkins-ci",
+    "passed_tests": [
+        "testConstructor",
+        "testAddConnection",
+        "testSetConnections",
+        "testGetConnections"
+    ],
+    "total_tests": 5,
+    "jar_path": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/jenkins-ci/build/libs/jenkins-ci-1.0.jar",
+    "output_dir": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/jenkins-ci/stats",
+    "failed": [
+        "testGetClient"
+    ]
+}

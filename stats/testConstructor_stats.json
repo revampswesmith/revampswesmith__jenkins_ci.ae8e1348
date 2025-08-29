@@ -1,0 +1,346 @@
+JBMC version 6.5.0 (cbmc-6.5.0) 64-bit x86_64 linux
+Trying to load Java main class: Main
+Found Java main class: Main
+Java: added 2336 String or Class constant symbols
+Generating GOTO Program
+Running GOTO functions transformation passes
+Running with 16 object bits, 48 offset bits (default)
+Starting Bounded Model Checking
+Unwinding recursion java::Main.<clinit_wrapper> iteration 1
+Runtime Symex: 0.155233s
+size of program expression: 1587 steps
+simple slicing removed 0 assignments
+Generated 139 VCC(s), 0 remaining after simplification
+Runtime Postprocess Equation: 0.000284307s
+
+** Results:
+[array-create-negative-size.1] Array size should be >= 0: SUCCESS
+[array-create-negative-size.2] Array size should be >= 0: SUCCESS
+[array-create-negative-size.3] Array size should be >= 0: SUCCESS
+[array-create-negative-size.4] Array size should be >= 0: SUCCESS
+[array-create-negative-size.5] Array size should be >= 0: SUCCESS
+[array-create-negative-size.6] Array size should be >= 0: SUCCESS
+[array-create-negative-size.7] Array size should be >= 0: SUCCESS
+[array-create-negative-size.8] Array size should be >= 0: SUCCESS
+[array-create-negative-size.9] Array size should be >= 0: SUCCESS
+function java::java.lang.String.length:()I
+[java::java.lang.String.length:()I.1] assertion: SUCCESS
+
+function java::java.lang.String.startsWith:(Ljava/lang/String;)Z
+[java::java.lang.String.startsWith:(Ljava/lang/String;)Z.1] assertion: SUCCESS
+[java::java.lang.String.startsWith:(Ljava/lang/String;)Z.2] assertion: SUCCESS
+[java::java.lang.String.startsWith:(Ljava/lang/String;)Z.3] assertion: SUCCESS
+[java::java.lang.String.startsWith:(Ljava/lang/String;)Z.4] assertion: SUCCESS
+
+GitLabClient.java function java::GitLabClient.<init>:(Ljava/lang/String;)V
+[java::GitLabClient.<init>:(Ljava/lang/String;)V.null-pointer-exception.1] line 4 Null pointer check: SUCCESS
+[java::GitLabClient.<init>:(Ljava/lang/String;)V.null-pointer-exception.2] line 5 Null pointer check: SUCCESS
+
+GitLabClient.java function java::GitLabClient.REVAMP_equals:(Ljava/lang/Object;)Z
+[java::GitLabClient.REVAMP_equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 25 Dynamic cast check: SUCCESS
+[java::GitLabClient.REVAMP_equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 26 Null pointer check: SUCCESS
+[java::GitLabClient.REVAMP_equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 26 Null pointer check: SUCCESS
+
+GitLabClient.java function java::GitLabClient.equals:(Ljava/lang/Object;)Z
+[java::GitLabClient.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 19 Dynamic cast check: SUCCESS
+[java::GitLabClient.equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 20 Null pointer check: SUCCESS
+[java::GitLabClient.equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 20 Null pointer check: SUCCESS
+
+GitLabClient.java function java::GitLabClient.object_equals:(Ljava/lang/String;Ljava/lang/String;)Z
+[java::GitLabClient.object_equals:(Ljava/lang/String;Ljava/lang/String;)Z.null-pointer-exception.1] line 12 Null pointer check: SUCCESS
+
+GitLabConnection.java function java::GitLabConnection.<init>:(Ljava/lang/String;)V
+[java::GitLabConnection.<init>:(Ljava/lang/String;)V.null-pointer-exception.1] line 5 Null pointer check: SUCCESS
+[java::GitLabConnection.<init>:(Ljava/lang/String;)V.null-pointer-exception.2] line 6 Null pointer check: SUCCESS
+[java::GitLabConnection.<init>:(Ljava/lang/String;)V.null-pointer-exception.3] line 7 Null pointer check: SUCCESS
+[java::GitLabConnection.<init>:(Ljava/lang/String;)V.null-pointer-exception.4] line 7 Null pointer check: SUCCESS
+
+GitLabConnection.java function java::GitLabConnection.<init>:(Ljava/lang/String;LMap;)V
+[java::GitLabConnection.<init>:(Ljava/lang/String;LMap;)V.null-pointer-exception.1] line 10 Null pointer check: SUCCESS
+[java::GitLabConnection.<init>:(Ljava/lang/String;LMap;)V.null-pointer-exception.2] line 11 Null pointer check: SUCCESS
+[java::GitLabConnection.<init>:(Ljava/lang/String;LMap;)V.null-pointer-exception.3] line 12 Null pointer check: SUCCESS
+
+GitLabConnection.java function java::GitLabConnection.equals:(Ljava/lang/Object;)Z
+[java::GitLabConnection.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 38 Dynamic cast check: SUCCESS
+[java::GitLabConnection.equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 39 Null pointer check: SUCCESS
+[java::GitLabConnection.equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 39 Null pointer check: SUCCESS
+[java::GitLabConnection.equals:(Ljava/lang/Object;)Z.null-pointer-exception.3] line 40 Null pointer check: SUCCESS
+[java::GitLabConnection.equals:(Ljava/lang/Object;)Z.null-pointer-exception.4] line 40 Null pointer check: SUCCESS
+
+GitLabConnection.java function java::GitLabConnection.getName:()Ljava/lang/String;
+[java::GitLabConnection.getName:()Ljava/lang/String;.null-pointer-exception.1] line 16 Null pointer check: SUCCESS
+
+GitLabConnection.java function java::GitLabConnection.object_equals:(Ljava/lang/String;Ljava/lang/String;)Z
+[java::GitLabConnection.object_equals:(Ljava/lang/String;Ljava/lang/String;)Z.null-pointer-exception.1] line 30 Null pointer check: SUCCESS
+
+GitLabConnectionConfig.java function java::GitLabConnectionConfig.<init>:()V
+[java::GitLabConnectionConfig.<init>:()V.null-pointer-exception.1] line 9 Null pointer check: SUCCESS
+[java::GitLabConnectionConfig.<init>:()V.null-pointer-exception.2] line 10 Null pointer check: SUCCESS
+[java::GitLabConnectionConfig.<init>:()V.null-pointer-exception.3] line 10 Null pointer check: SUCCESS
+[java::GitLabConnectionConfig.<init>:()V.null-pointer-exception.4] line 11 Null pointer check: SUCCESS
+
+GitLabConnectionConfigNew.java function java::GitLabConnectionConfigNew.<init>:()V
+[java::GitLabConnectionConfigNew.<init>:()V.null-pointer-exception.1] line 8 Null pointer check: SUCCESS
+[java::GitLabConnectionConfigNew.<init>:()V.null-pointer-exception.2] line 9 Null pointer check: SUCCESS
+[java::GitLabConnectionConfigNew.<init>:()V.null-pointer-exception.3] line 9 Null pointer check: SUCCESS
+[java::GitLabConnectionConfigNew.<init>:()V.null-pointer-exception.4] line 10 Null pointer check: SUCCESS
+
+GitLabConnectionConfigNew.java function java::GitLabConnectionConfigNew.<init>:(LMap;Z)V
+[java::GitLabConnectionConfigNew.<init>:(LMap;Z)V.null-pointer-exception.1] line 17 Null pointer check: SUCCESS
+[java::GitLabConnectionConfigNew.<init>:(LMap;Z)V.null-pointer-exception.2] line 18 Null pointer check: SUCCESS
+[java::GitLabConnectionConfigNew.<init>:(LMap;Z)V.null-pointer-exception.3] line 19 Null pointer check: SUCCESS
+
+Item.java function java::Item.<init>:(I)V
+[java::Item.<init>:(I)V.null-pointer-exception.1] line 4 Null pointer check: SUCCESS
+[java::Item.<init>:(I)V.null-pointer-exception.2] line 5 Null pointer check: SUCCESS
+
+Item.java function java::Item.REVAMP_equals:(Ljava/lang/Object;)Z
+[java::Item.REVAMP_equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 20 Dynamic cast check: SUCCESS
+[java::Item.REVAMP_equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 21 Null pointer check: SUCCESS
+[java::Item.REVAMP_equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 21 Null pointer check: SUCCESS
+
+Item.java function java::Item.equals:(Ljava/lang/Object;)Z
+[java::Item.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 12 Dynamic cast check: SUCCESS
+[java::Item.equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 13 Null pointer check: SUCCESS
+[java::Item.equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 13 Null pointer check: SUCCESS
+
+List.java function java::List$1.<init>:(LList;)V
+[java::List$1.<init>:(LList;)V.null-pointer-exception.1] line 120 Null pointer check: SUCCESS
+[java::List$1.<init>:(LList;)V.null-pointer-exception.2] line 120 Null pointer check: SUCCESS
+[java::List$1.<init>:(LList;)V.null-pointer-exception.3] line 122 Null pointer check: SUCCESS
+
+List.java function java::List$1.hasNext:()Z
+[java::List$1.hasNext:()Z.null-pointer-exception.1] line 126 Null pointer check: SUCCESS
+[java::List$1.hasNext:()Z.null-pointer-exception.2] line 128 Null pointer check: SUCCESS
+[java::List$1.hasNext:()Z.null-pointer-exception.3] line 129 Null pointer check: SUCCESS
+[java::List$1.hasNext:()Z.null-pointer-exception.4] line 129 Null pointer check: SUCCESS
+[java::List$1.hasNext:()Z.null-pointer-exception.5] line 132 Null pointer check: SUCCESS
+[java::List$1.hasNext:()Z.null-pointer-exception.6] line 132 Null pointer check: SUCCESS
+[java::List$1.hasNext:()Z.null-pointer-exception.7] line 132 Null pointer check: SUCCESS
+[java::List$1.hasNext:()Z.null-pointer-exception.8] line 133 Null pointer check: SUCCESS
+[java::List$1.hasNext:()Z.null-pointer-exception.9] line 133 Null pointer check: SUCCESS
+
+List.java function java::List$1.next:()Ljava/lang/Object;
+[java::List$1.next:()Ljava/lang/Object;.null-pointer-exception.1] line 141 Null pointer check: SUCCESS
+
+List.java function java::List.<init>:()V
+[java::List.<init>:()V.null-pointer-exception.1] line 7 Null pointer check: SUCCESS
+[java::List.<init>:()V.null-pointer-exception.2] line 8 Null pointer check: SUCCESS
+[java::List.<init>:()V.null-pointer-exception.3] line 9 Null pointer check: SUCCESS
+
+List.java function java::List.access$000:(LList;)Ljava/lang/Object;
+[java::List.access$000:(LList;)Ljava/lang/Object;.null-pointer-exception.1] line 3 Null pointer check: SUCCESS
+
+List.java function java::List.access$100:(LList;)Ljava/lang/Object;
+[java::List.access$100:(LList;)Ljava/lang/Object;.null-pointer-exception.1] line 3 Null pointer check: SUCCESS
+
+List.java function java::List.iterator:()Ljava/util/Iterator;
+[java::List.iterator:()Ljava/util/Iterator;.null-pointer-exception.1] line 120 Null pointer check: SUCCESS
+
+List.java function java::List.size:()I
+[java::List.size:()I.null-pointer-exception.1] line 18 Null pointer check: SUCCESS
+[java::List.size:()I.null-pointer-exception.2] line 20 Null pointer check: SUCCESS
+
+Main.java function java::Main.<clinit>:()V
+[java::Main.<clinit>:()V.null-pointer-exception.1] line 3 Null pointer check: SUCCESS
+
+Main.java function java::Main.check:(LGitLabConnectionConfig;LGitLabConnectionConfigNew;)Z
+[java::Main.check:(LGitLabConnectionConfig;LGitLabConnectionConfigNew;)Z.null-pointer-exception.1] line 262 Null pointer check: SUCCESS
+[java::Main.check:(LGitLabConnectionConfig;LGitLabConnectionConfigNew;)Z.null-pointer-exception.2] line 262 Null pointer check: SUCCESS
+[java::Main.check:(LGitLabConnectionConfig;LGitLabConnectionConfigNew;)Z.null-pointer-exception.3] line 262 Null pointer check: SUCCESS
+[java::Main.check:(LGitLabConnectionConfig;LGitLabConnectionConfigNew;)Z.null-pointer-exception.4] line 262 Null pointer check: SUCCESS
+[java::Main.check:(LGitLabConnectionConfig;LGitLabConnectionConfigNew;)Z.null-pointer-exception.5] line 263 Null pointer check: SUCCESS
+[java::Main.check:(LGitLabConnectionConfig;LGitLabConnectionConfigNew;)Z.null-pointer-exception.6] line 263 Null pointer check: SUCCESS
+[java::Main.check:(LGitLabConnectionConfig;LGitLabConnectionConfigNew;)Z.null-pointer-exception.7] line 263 Null pointer check: SUCCESS
+[java::Main.check:(LGitLabConnectionConfig;LGitLabConnectionConfigNew;)Z.null-pointer-exception.8] line 263 Null pointer check: SUCCESS
+[java::Main.check:(LGitLabConnectionConfig;LGitLabConnectionConfigNew;)Z.bad-dynamic-cast.1] line 264 Dynamic cast check: SUCCESS
+[java::Main.check:(LGitLabConnectionConfig;LGitLabConnectionConfigNew;)Z.null-pointer-exception.9] line 264 Null pointer check: SUCCESS
+[java::Main.check:(LGitLabConnectionConfig;LGitLabConnectionConfigNew;)Z.null-pointer-exception.10] line 264 Null pointer check: SUCCESS
+[java::Main.check:(LGitLabConnectionConfig;LGitLabConnectionConfigNew;)Z.null-pointer-exception.11] line 264 Null pointer check: SUCCESS
+[java::Main.check:(LGitLabConnectionConfig;LGitLabConnectionConfigNew;)Z.null-pointer-exception.12] line 264 Null pointer check: SUCCESS
+[java::Main.check:(LGitLabConnectionConfig;LGitLabConnectionConfigNew;)Z.bad-dynamic-cast.2] line 265 Dynamic cast check: SUCCESS
+[java::Main.check:(LGitLabConnectionConfig;LGitLabConnectionConfigNew;)Z.null-pointer-exception.13] line 265 Null pointer check: SUCCESS
+[java::Main.check:(LGitLabConnectionConfig;LGitLabConnectionConfigNew;)Z.null-pointer-exception.14] line 265 Null pointer check: SUCCESS
+[java::Main.check:(LGitLabConnectionConfig;LGitLabConnectionConfigNew;)Z.null-pointer-exception.15] line 265 Null pointer check: SUCCESS
+[java::Main.check:(LGitLabConnectionConfig;LGitLabConnectionConfigNew;)Z.null-pointer-exception.16] line 266 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetGitLabClient:()LGitLabClient;
+[java::Main.nondetGitLabClient:()LGitLabClient;.null-pointer-exception.1] line 164 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetGitLabConnection:(I)LGitLabConnection;
+[java::Main.nondetGitLabConnection:(I)LGitLabConnection;.null-pointer-exception.1] line 132 Null pointer check: SUCCESS
+[java::Main.nondetGitLabConnection:(I)LGitLabConnection;.null-pointer-exception.2] line 135 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetGitLabConnectionConfigNew:(I)LGitLabConnectionConfigNew;
+[java::Main.nondetGitLabConnectionConfigNew:(I)LGitLabConnectionConfigNew;.null-pointer-exception.1] line 90 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetItem:()LItem;
+[java::Main.nondetItem:()LItem;.null-pointer-exception.1] line 140 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetMap_Item_GitlabClient:(I)LMap;
+[java::Main.nondetMap_Item_GitlabClient:(I)LMap;.null-pointer-exception.1] line 154 Null pointer check: SUCCESS
+[java::Main.nondetMap_Item_GitlabClient:(I)LMap;.null-pointer-exception.2] line 158 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetMap_String_GitLabConnection:(I)LMap;
+[java::Main.nondetMap_String_GitLabConnection:(I)LMap;.null-pointer-exception.1] line 99 Null pointer check: SUCCESS
+[java::Main.nondetMap_String_GitLabConnection:(I)LMap;.null-pointer-exception.2] line 107 Null pointer check: SUCCESS
+[java::Main.nondetMap_String_GitLabConnection:(I)LMap;.null-pointer-exception.3] line 113 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetMap_String_Map_Item_GitlabClient:(I)LMap;
+[java::Main.nondetMap_String_Map_Item_GitlabClient:(I)LMap;.null-pointer-exception.1] line 144 Null pointer check: SUCCESS
+[java::Main.nondetMap_String_Map_Item_GitlabClient:(I)LMap;.null-pointer-exception.2] line 148 Null pointer check: SUCCESS
+
+Main.java function java::Main.testConstructor:()V
+[java::Main.testConstructor:()V.1] line 12 no uncaught exception: SUCCESS
+[java::Main.testConstructor:()V.null-pointer-exception.1] line 12 Null pointer check: SUCCESS
+[java::Main.testConstructor:()V.null-pointer-exception.2] line 14 Null pointer check: SUCCESS
+[java::Main.testConstructor:()V.assertion.1] line 15 assertion at file Main.java line 15 function java::Main.testConstructor:()V bytecode-index 20: SUCCESS
+[java::Main.testConstructor:()V.null-pointer-exception.3] line 15 Null pointer check: SUCCESS
+
+Map.java function java::Map.<init>:()V
+[java::Map.<init>:()V.null-pointer-exception.1] line 13 Null pointer check: SUCCESS
+[java::Map.<init>:()V.null-pointer-exception.2] line 14 Null pointer check: SUCCESS
+[java::Map.<init>:()V.null-pointer-exception.3] line 15 Null pointer check: SUCCESS
+[java::Map.<init>:()V.null-pointer-exception.4] line 16 Null pointer check: SUCCESS
+[java::Map.<init>:()V.null-pointer-exception.5] line 17 Null pointer check: SUCCESS
+
+Map.java function java::Map.REVAMP_getK1:()Ljava/lang/Object;
+[java::Map.REVAMP_getK1:()Ljava/lang/Object;.null-pointer-exception.1] line 20 Null pointer check: SUCCESS
+
+Map.java function java::Map.REVAMP_getK2:()Ljava/lang/Object;
+[java::Map.REVAMP_getK2:()Ljava/lang/Object;.null-pointer-exception.1] line 21 Null pointer check: SUCCESS
+
+Map.java function java::Map.REVAMP_getV1:()Ljava/lang/Object;
+[java::Map.REVAMP_getV1:()Ljava/lang/Object;.null-pointer-exception.1] line 23 Null pointer check: SUCCESS
+
+Map.java function java::Map.REVAMP_getV2:()Ljava/lang/Object;
+[java::Map.REVAMP_getV2:()Ljava/lang/Object;.null-pointer-exception.1] line 25 Null pointer check: SUCCESS
+
+Map.java function java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.1] line 137 Null pointer check: SUCCESS
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.2] line 137 Null pointer check: SUCCESS
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.3] line 138 Null pointer check: SUCCESS
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.4] line 140 Null pointer check: SUCCESS
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.5] line 142 Null pointer check: SUCCESS
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.6] line 142 Null pointer check: SUCCESS
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.7] line 143 Null pointer check: SUCCESS
+
+Map.java function java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.1] line 66 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.2] line 67 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.3] line 68 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.4] line 71 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.5] line 71 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.6] line 72 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.7] line 73 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.8] line 74 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.9] line 77 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.10] line 78 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.11] line 79 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.12] line 82 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.13] line 82 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.14] line 83 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.15] line 84 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.16] line 85 Null pointer check: SUCCESS
+
+Map.java function java::Map.size:()I
+[java::Map.size:()I.null-pointer-exception.1] line 150 Null pointer check: SUCCESS
+[java::Map.size:()I.null-pointer-exception.2] line 152 Null pointer check: SUCCESS
+
+Utils.java function java::Utils.REVAMP_GitLabClienteq:(LGitLabClient;LGitLabClient;)Z
+[java::Utils.REVAMP_GitLabClienteq:(LGitLabClient;LGitLabClient;)Z.null-pointer-exception.1] line 18 Null pointer check: SUCCESS
+
+Utils.java function java::Utils.REVAMP_equals_Map_Item_GitlabClient:(LMap;LMap;)Z
+[java::Utils.REVAMP_equals_Map_Item_GitlabClient:(LMap;LMap;)Z.bad-dynamic-cast.1] line 45 Dynamic cast check: SUCCESS
+[java::Utils.REVAMP_equals_Map_Item_GitlabClient:(LMap;LMap;)Z.null-pointer-exception.1] line 45 Null pointer check: SUCCESS
+[java::Utils.REVAMP_equals_Map_Item_GitlabClient:(LMap;LMap;)Z.bad-dynamic-cast.2] line 46 Dynamic cast check: SUCCESS
+[java::Utils.REVAMP_equals_Map_Item_GitlabClient:(LMap;LMap;)Z.null-pointer-exception.2] line 46 Null pointer check: SUCCESS
+[java::Utils.REVAMP_equals_Map_Item_GitlabClient:(LMap;LMap;)Z.bad-dynamic-cast.3] line 47 Dynamic cast check: SUCCESS
+[java::Utils.REVAMP_equals_Map_Item_GitlabClient:(LMap;LMap;)Z.null-pointer-exception.3] line 47 Null pointer check: SUCCESS
+[java::Utils.REVAMP_equals_Map_Item_GitlabClient:(LMap;LMap;)Z.bad-dynamic-cast.4] line 48 Dynamic cast check: SUCCESS
+[java::Utils.REVAMP_equals_Map_Item_GitlabClient:(LMap;LMap;)Z.null-pointer-exception.4] line 48 Null pointer check: SUCCESS
+[java::Utils.REVAMP_equals_Map_Item_GitlabClient:(LMap;LMap;)Z.bad-dynamic-cast.5] line 50 Dynamic cast check: SUCCESS
+[java::Utils.REVAMP_equals_Map_Item_GitlabClient:(LMap;LMap;)Z.null-pointer-exception.5] line 50 Null pointer check: SUCCESS
+[java::Utils.REVAMP_equals_Map_Item_GitlabClient:(LMap;LMap;)Z.bad-dynamic-cast.6] line 51 Dynamic cast check: SUCCESS
+[java::Utils.REVAMP_equals_Map_Item_GitlabClient:(LMap;LMap;)Z.null-pointer-exception.6] line 51 Null pointer check: SUCCESS
+[java::Utils.REVAMP_equals_Map_Item_GitlabClient:(LMap;LMap;)Z.bad-dynamic-cast.7] line 53 Dynamic cast check: SUCCESS
+[java::Utils.REVAMP_equals_Map_Item_GitlabClient:(LMap;LMap;)Z.null-pointer-exception.7] line 53 Null pointer check: SUCCESS
+[java::Utils.REVAMP_equals_Map_Item_GitlabClient:(LMap;LMap;)Z.bad-dynamic-cast.8] line 54 Dynamic cast check: SUCCESS
+[java::Utils.REVAMP_equals_Map_Item_GitlabClient:(LMap;LMap;)Z.null-pointer-exception.8] line 54 Null pointer check: SUCCESS
+
+Utils.java function java::Utils.REVAMP_equals_String_Map_Item_GitlabClient:(LMap;LMap;)Z
+[java::Utils.REVAMP_equals_String_Map_Item_GitlabClient:(LMap;LMap;)Z.bad-dynamic-cast.1] line 69 Dynamic cast check: SUCCESS
+[java::Utils.REVAMP_equals_String_Map_Item_GitlabClient:(LMap;LMap;)Z.null-pointer-exception.1] line 69 Null pointer check: SUCCESS
+[java::Utils.REVAMP_equals_String_Map_Item_GitlabClient:(LMap;LMap;)Z.bad-dynamic-cast.2] line 70 Dynamic cast check: SUCCESS
+[java::Utils.REVAMP_equals_String_Map_Item_GitlabClient:(LMap;LMap;)Z.null-pointer-exception.2] line 70 Null pointer check: SUCCESS
+[java::Utils.REVAMP_equals_String_Map_Item_GitlabClient:(LMap;LMap;)Z.bad-dynamic-cast.3] line 71 Dynamic cast check: SUCCESS
+[java::Utils.REVAMP_equals_String_Map_Item_GitlabClient:(LMap;LMap;)Z.null-pointer-exception.3] line 71 Null pointer check: SUCCESS
+[java::Utils.REVAMP_equals_String_Map_Item_GitlabClient:(LMap;LMap;)Z.bad-dynamic-cast.4] line 72 Dynamic cast check: SUCCESS
+[java::Utils.REVAMP_equals_String_Map_Item_GitlabClient:(LMap;LMap;)Z.null-pointer-exception.4] line 72 Null pointer check: SUCCESS
+[java::Utils.REVAMP_equals_String_Map_Item_GitlabClient:(LMap;LMap;)Z.bad-dynamic-cast.5] line 74 Dynamic cast check: SUCCESS
+[java::Utils.REVAMP_equals_String_Map_Item_GitlabClient:(LMap;LMap;)Z.null-pointer-exception.5] line 74 Null pointer check: SUCCESS
+[java::Utils.REVAMP_equals_String_Map_Item_GitlabClient:(LMap;LMap;)Z.bad-dynamic-cast.6] line 75 Dynamic cast check: SUCCESS
+[java::Utils.REVAMP_equals_String_Map_Item_GitlabClient:(LMap;LMap;)Z.null-pointer-exception.6] line 75 Null pointer check: SUCCESS
+[java::Utils.REVAMP_equals_String_Map_Item_GitlabClient:(LMap;LMap;)Z.bad-dynamic-cast.7] line 77 Dynamic cast check: SUCCESS
+[java::Utils.REVAMP_equals_String_Map_Item_GitlabClient:(LMap;LMap;)Z.null-pointer-exception.7] line 77 Null pointer check: SUCCESS
+[java::Utils.REVAMP_equals_String_Map_Item_GitlabClient:(LMap;LMap;)Z.bad-dynamic-cast.8] line 78 Dynamic cast check: SUCCESS
+[java::Utils.REVAMP_equals_String_Map_Item_GitlabClient:(LMap;LMap;)Z.null-pointer-exception.8] line 78 Null pointer check: SUCCESS
+
+Utils.java function java::Utils.REVAMP_itemeq:(LItem;LItem;)Z
+[java::Utils.REVAMP_itemeq:(LItem;LItem;)Z.null-pointer-exception.1] line 7 Null pointer check: SUCCESS
+
+Utils.java function java::Utils.REVAMP_streq:(Ljava/lang/String;Ljava/lang/String;)Z
+[java::Utils.REVAMP_streq:(Ljava/lang/String;Ljava/lang/String;)Z.null-pointer-exception.1] line 12 Null pointer check: SUCCESS
+
+java/lang/AssertionError.java function java::java.lang.AssertionError.<init>:()V
+[java::java.lang.AssertionError.<init>:()V.null-pointer-exception.1] line 49 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.1] line 473 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.2] line 474 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.3] line 475 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.4] line 476 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.5] line 477 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.6] line 478 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.7] line 479 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.8] line 480 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.cproverNondetInitialize:()V
+[java::java.lang.Class.cproverNondetInitialize:()V.null-pointer-exception.1] line 454 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverNondetInitialize:()V.null-pointer-exception.2] line 455 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.desiredAssertionStatus:()Z
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.1] line 421 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.2] line 428 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.3] line 429 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.4] line 430 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.5] line 430 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.6] line 432 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.getClassLoader:()Ljava/lang/ClassLoader;
+[java::java.lang.Class.getClassLoader:()Ljava/lang/ClassLoader;.null-pointer-exception.1] line 191 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.getName:()Ljava/lang/String;
+[java::java.lang.Class.getName:()Ljava/lang/String;.null-pointer-exception.1] line 158 Null pointer check: SUCCESS
+
+java/lang/Error.java function java::java.lang.Error.<init>:()V
+[java::java.lang.Error.<init>:()V.null-pointer-exception.1] line 58 Null pointer check: SUCCESS
+
+java/lang/Object.java function java::java.lang.Object.<init>:()V
+[java::java.lang.Object.<init>:()V.null-pointer-exception.1] line 40 Null pointer check: SUCCESS
+
+java/lang/String.java function java::java.lang.String.equals:(Ljava/lang/Object;)Z
+[java::java.lang.String.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 1573 Dynamic cast check: SUCCESS
+
+java/lang/Throwable.java function java::java.lang.Throwable.<init>:()V
+[java::java.lang.Throwable.<init>:()V.null-pointer-exception.2] line 201 Null pointer check: SUCCESS
+[java::java.lang.Throwable.<init>:()V.null-pointer-exception.1] line 264 Null pointer check: SUCCESS
+[java::java.lang.Throwable.<init>:()V.null-pointer-exception.3] line 266 Null pointer check: SUCCESS
+
+org/cprover/CProverString.java function java::org.cprover.CProverString.equals:(Ljava/lang/String;Ljava/lang/String;)Z
+[java::org.cprover.CProverString.equals:(Ljava/lang/String;Ljava/lang/String;)Z.null-pointer-exception.1] line 159 Null pointer check: SUCCESS
+[java::org.cprover.CProverString.equals:(Ljava/lang/String;Ljava/lang/String;)Z.null-pointer-exception.2] line 159 Null pointer check: SUCCESS
+[java::org.cprover.CProverString.equals:(Ljava/lang/String;Ljava/lang/String;)Z.null-pointer-exception.3] line 159 Null pointer check: SUCCESS
+
+** 0 of 210 failed (1 iterations)
+VERIFICATION SUCCESSFUL
